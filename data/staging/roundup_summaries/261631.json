@@ -2,55 +2,59 @@
   "schema_version": 2,
   "status": "success",
   "model": "deepseek-v4-flash",
-  "source_hash": "13423aa3eacecad76d57c74dadd537f426e2005241e7e7fe5b5b516d1ad483ce",
-  "last_attempt_source_hash": "13423aa3eacecad76d57c74dadd537f426e2005241e7e7fe5b5b516d1ad483ce",
-  "captured_at": "2026-12-01T17:20:15.671494+00:00",
-  "last_attempt_at": "2026-12-01T17:20:15.671516+00:00",
-  "last_success_at": "2026-12-01T17:20:15.671519+00:00",
+  "source_hash": "c41899281347ab095a15b2bd971f8d993e2d44faaf4fee64609b47f57eea1b85",
+  "last_attempt_source_hash": "c41899281347ab095a15b2bd971f8d993e2d44faaf4fee64609b47f57eea1b85",
+  "captured_at": "2026-12-05T08:59:11.599701+00:00",
+  "last_attempt_at": "2026-12-05T08:59:11.599722+00:00",
+  "last_success_at": "2026-12-05T08:59:11.599725+00:00",
   "source_url": "https://www.52audio.com/archives/261631.html",
-  "overview": "本文是我爱音频网对2025年发布的41款传统入耳式TWS耳机拆解报告的汇总，覆盖acer、Apple、倍思、beyerdynamic、Bose、漫步者、HIFIMAN、荣耀、华为、iQOO、JBL、机械师、纽曼、一加、OPPO、OVEVO、QCY、realme、弱水时砂、SENNHEISER、绿联、TOZO、vivo、小米等23个品牌。文章通过拆解分析了充电盒和耳机内部的硬件配置，包括电池、电源管理芯片、蓝牙音频SoC、保护IC等，并统计了主要芯片和电池厂商的采用占比。汇总显示TWS耳机内部配置已高度集成化，充电盒SoC和耳机SoC方案成为主流，同时揭示了各品牌在方案选型上的多样性。",
+  "overview": "本文是我爱音频网对2025年发布的41款传统入耳式TWS耳机拆解报告的汇总，覆盖acer、Apple、倍思、beyerdynamic、Bose、漫步者、HIFIMAN、荣耀、华为、iQOO、JBL、机械师、纽曼、一加、OPPO、OVEVO、QCY、realme、弱水时砂、SENNHEISER、绿联、TOZO、vivo、小米等23个品牌。文章通过拆解分析了充电盒和耳机内部的硬件配置，包括电源管理芯片、蓝牙音频SoC、过压过流保护IC、锂电保护IC、电池、扬声器、麦克风等，并统计了主要芯片和电池厂商的采用占比。文章指出TWS耳机内部配置已高度集成化，充电盒SoC和耳机SoC方案成为主流，同时品牌持续推出覆盖不同价位和使用场景的产品。",
   "key_findings": [
     {
       "title": "充电盒电源管理芯片厂商占比",
-      "text": "41款产品中，充电盒电源管理芯片来自8大厂商的22款方案。厂商占比为：SinhMicro昇生微电子29.27%、INJOINIC英集芯26.83%、ETA钰泰12.20%、LY来远电子7.32%、Renesas瑞萨4.88%，其余厂商各占2.44%或7.32%。ETA9030V、IP5528、IP5529、SS88E8H等型号获多款产品采用。"
+      "text": "41款TWS耳机充电盒电源管理芯片来自8大厂商的22款方案，占比为：SinhMicro昇生微电子29.27%、INJOINIC英集芯26.83%、ETA钰泰12.20%、LY来远电子7.32%、Renesas瑞萨4.88%、ConvenientPower易冲半导体2.44%、JL杰理科技2.44%、LPS微源半导体2.44%、Southchip南芯2.44%、思远半导体2.44%、其他7.32%。"
     },
     {
       "title": "蓝牙音频SoC厂商占比",
-      "text": "耳机蓝牙音频SoC由9大芯片原厂提供32款方案。厂商占比为：BES恒玄科技26.83%、JL杰理科技19.51%、Bluetrum中科蓝讯17.07%、WUQI物奇17.07%、AIROHA达发4.88%、HiSilicon海思4.88%、Qualcomm高通4.88%、Apple苹果2.44%、REALTEK瑞昱2.44%。WQ7034AX、BES2600IHC、BES2710IUC、BT8932H、JL7096D等型号获多款产品采用。"
+      "text": "耳机蓝牙音频SoC包括9大芯片原厂推出的32款方案，占比为：BES恒玄科技26.83%、JL杰理科技19.51%、Bluetrum中科蓝讯17.07%、WUQI物奇17.07%、AIROHA达发4.88%、HiSilicon海思4.88%、Qualcomm高通4.88%、Apple苹果2.44%、REALTEK瑞昱2.44%。"
     },
     {
-      "title": "电池供应商分布",
-      "text": "充电盒电池厂商包括WEL旭航诚、GF新余赣锋、VDL紫建电子、ATL新能源、CEL金赛尔等，其中WEL旭航诚、GF新余赣锋、VDL紫建电子获多款产品采用。耳机电池厂商包括MIC-POWER微电新能源、VDL紫建电子、GF新余赣锋等，MIC-POWER微电新能源和VDL紫建电子获多款产品采用。"
+      "title": "高采用率芯片方案",
+      "text": "充电盒电源管理芯片中，ETA钰泰ETA9030V、INJOINIC英集芯IP5528、IP5529充电仓管理SoC、SinhMicro昇生微电子SS88E8H POWER MCU获得多款产品采用。耳机蓝牙音频SoC中，WUQI物奇WQ7034AX、BES恒玄BES2600IHC、BES2710IUC、Bluetrum中科蓝讯BT8932H、JL杰理科技JL7096D方案获得多款产品采用。"
     },
     {
-      "title": "保护IC与传感器方案",
-      "text": "过压过流保护IC包括LPS微源半导体LP5308、Prisemi芯导科技P14C1S等方案；锂电池保护IC包括WINSEMI稳先微WSDF2310系列、ICM创芯微CM1126B系列等。传感器方面，扬声器来自盛佳丽、泉声、瑞勤电子、楼氏电子等；MEMS麦克风来自瑞勤电子、敏芯微电子、意芯微电子等；陀螺仪来自ST意法半导体、TDK、博世等。"
+      "title": "电池厂商采用情况",
+      "text": "充电盒电池厂商包括WEL旭航诚、GF新余赣锋、VDL紫建电子、ATL新能源、CEL金赛尔等，其中WEL旭航诚、GF新余赣锋、VDL紫建电子获得多款产品采用。耳机电池厂商包括MIC-POWER微电新能源、VDL紫建电子、GF新余赣锋等，其中MIC-POWER微电新能源、VDL紫建电子获得多款产品采用。"
     },
     {
-      "title": "产品形态与功能趋势",
-      "text": "汇总产品涵盖入耳式、半入耳式、豆状等多种形态，功能上主动降噪普及，部分产品配备充电盒触摸屏、RGB灯效、无线充电、双单元或三单元扬声器系统。内部配置高度集成化，充电盒SoC和耳机SoC方案成为主流，同时各品牌根据定位灵活选用不同芯片和电池方案。"
+      "title": "内部配置高度集成化",
+      "text": "通过拆解了解到，TWS耳机充电盒内部主要配置包括电池、电源管理芯片、升压芯片、过压过流保护IC、锂电保护IC等；耳机内部主要配置涵盖电池、扬声器、麦克风、蓝牙音频SoC、触摸检测IC、充电IC、锂电保护IC、陀螺仪等。经过多年发展，TWS耳机内部配置已高度集成化，充电盒SoC、耳机SoC方案是当下的主流。"
+    },
+    {
+      "title": "产品形态与功能多样化",
+      "text": "汇总的41款产品涵盖柄状入耳式、豆状入耳式、半入耳式等多种外观形态，功能上包括主动降噪、无线充电、屏幕显示、心率检测、头部追踪等。品牌持续推出覆盖不同价位、不同使用场景的产品，满足消费者个性化需求。"
     }
   ],
   "image_highlights": [
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210474072.png",
       "description": "原文配图",
-      "caption": "充电盒电源管理芯片厂商占比饼图"
+      "caption": "41款TWS耳机充电盒电源管理芯片厂商占比饼图"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210473540.png",
       "description": "原文配图",
-      "caption": "耳机蓝牙音频SoC厂商占比饼图"
+      "caption": "41款TWS耳机蓝牙音频SoC厂商占比饼图"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210473346.png",
       "description": "原文配图",
-      "caption": "充电盒过压过流保护IC厂商及方案"
+      "caption": "41款TWS耳机充电盒过压过流保护IC厂商及方案汇总图"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210473146.png",
       "description": "原文配图",
-      "caption": "锂电池保护IC厂商及方案"
+      "caption": "41款TWS耳机锂电池保护IC厂商及方案汇总图"
     }
   ]
 }
