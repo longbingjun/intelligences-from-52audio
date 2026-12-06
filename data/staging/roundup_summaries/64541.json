@@ -2,59 +2,59 @@
   "schema_version": 2,
   "status": "success",
   "model": "deepseek-v4-flash",
-  "source_hash": "01d781c3193c57d70b9e9ca5884f5bc9cd8cf0f6beb2a573d996fbd865732aba",
-  "last_attempt_source_hash": "01d781c3193c57d70b9e9ca5884f5bc9cd8cf0f6beb2a573d996fbd865732aba",
-  "captured_at": "2026-12-05T08:59:51.405603+00:00",
-  "last_attempt_at": "2026-12-05T08:59:51.405621+00:00",
-  "last_success_at": "2026-12-05T08:59:51.405623+00:00",
+  "source_hash": "93c8754e9ec5f5e5ae0f76db8cbc6546f60d84807dffd7750e51f0200d94f20d",
+  "last_attempt_source_hash": "93c8754e9ec5f5e5ae0f76db8cbc6546f60d84807dffd7750e51f0200d94f20d",
+  "captured_at": "2026-12-06T08:49:33.529456+00:00",
+  "last_attempt_at": "2026-12-06T08:49:33.529471+00:00",
+  "last_success_at": "2026-12-06T08:49:33.529473+00:00",
   "source_url": "https://www.52audio.com/archives/64541.html",
-  "overview": "本文是我爱音频网基于近500篇拆解报告，对2020年发布的24款支持主动降噪（ANC）功能的真无线耳机进行的汇总分析，覆盖19个品牌，包括手机厂商、传统音频品牌和新兴品牌。文章按品牌英文首字母排序，每款产品包含编辑点评和拆解报告链接，点评涉及外观设计、内部结构、主控芯片、降噪方案、电池容量等拆解可见信息。文章指出2020年ANC功能在TWS耳机中迅速普及，苹果AirPods Pro的发布是重要推动因素，华为、三星、OPPO、小米等手机品牌和BOSE、索尼等音频品牌均已布局，产品性能向AirPods Pro靠近。",
+  "overview": "本文是我爱音频网基于近500篇拆解报告，对2020年发布的24款支持主动降噪（ANC）功能的TWS真无线耳机进行的汇总分析，覆盖19个品牌，包括手机厂商、传统音频品牌及新锐品牌。文章按品牌英文首字母排序，每款产品包含编辑点评和拆解报告链接，重点呈现了产品外观设计、内部结构、主控芯片、降噪方案、电池容量等硬件信息。文章指出，2020年ANC功能在TWS耳机中迅速普及，苹果AirPods Pro的发布是重要推动力，华为、三星、OPPO、小米等手机品牌与BOSE、索尼、漫步者、万魔等音频品牌均已布局，产品性能不断向AirPods Pro靠近。尽管ANC TWS耳机数量仍少于普通TWS耳机，但2020年已成为重要转折点，ANC功能有望逐渐成为标准配置。",
   "key_findings": [
     {
-      "title": "ANC功能在2020年快速普及",
-      "text": "文章汇总的24款ANC TWS耳机均于2020年或之前发布，涵盖19个品牌，包括苹果、华为、三星、OPPO、小米等手机厂商和BOSE、索尼、漫步者、万魔等音频品牌，以及亚马逊、出门问问等跨界品牌。文章称2020年支持ANC的TWS耳机数量相较往年有极大增长。"
+      "title": "ANC功能普及与品牌布局",
+      "text": "2020年支持主动降噪的TWS耳机数量大幅增长，文章汇总了19个品牌的24款产品。手机品牌如华为、三星、OPPO、小米，音频品牌如BOSE、索尼、漫步者、万魔等均已推出ANC TWS耳机，产品价格覆盖中高端多个档位。"
     },
     {
-      "title": "主控芯片方案呈现多元化",
-      "text": "拆解显示，恒玄BES2300系列被漫步者、小米、OPPO、realme、出门问问、小鸟、Urbanista等多款产品采用；高通QCC系列用于万魔、233621、BOSE、小鸟等；络达方案用于Haylou、紫米、索尼；华为用麒麟A1，三星用博通BCM43015，苹果用H1 SiP。"
+      "title": "主控芯片方案集中度",
+      "text": "拆解显示，恒玄BES2300系列（包括BES2300YP、BES2300Z等）被漫步者、小米、OPPO、realme、出门问问、小鸟、Urbanista等多款产品采用；高通QCC系列（QCC3034、QCC5124、QCC5127等）用于万魔、233621、BOSE、小鸟等；络达AB1552A、AB1562A用于Haylou、紫米；苹果H1 SiP用于AirPods Pro；三星Galaxy Buds Live采用博通BCM43015与恒玄BES3003。"
     },
     {
-      "title": "降噪方案以混合降噪为主",
-      "text": "多数产品采用前馈+后馈麦克风的混合降噪方案，如华为FreeBuds Pro、小米Air 2 Pro、OPPO Enco X、realme Buds Air Pro等；Haylou T16采用反馈降噪；荣耀FlyPods 3和华为FreeBuds 3为半入耳式ANC；三星Galaxy Buds Live的ANC被文章视为附加功能。"
+      "title": "降噪方案与麦克风配置",
+      "text": "多数产品采用前馈+后馈混合降噪方案，如华为FreeBuds Pro、小米Air 2 Pro、OPPO Enco X、realme Buds Air Pro等。部分产品采用反馈降噪方案（如Haylou T16）或前馈降噪方案（如出门问问Ticpods ANC）。麦克风数量从双麦到三麦不等，部分产品复用后馈麦克风进行通话降噪（如OPPO Enco W51、realme Buds Air Pro）。"
     },
     {
-      "title": "无线充电与快充功能渗透",
-      "text": "多款产品充电盒支持无线充电，如万魔圈铁ANC、BOSE QuietComfort Earbuds、华为FreeBuds Pro、小米Air 2 Pro、OPPO Enco X、紫米PurPods Pro等；部分产品支持快速充电，如realme Buds Air Pro宣传充电10分钟听歌3小时。"
+      "title": "电池与充电配置",
+      "text": "充电盒电池容量多在400-600mAh之间，如万魔410mAh、233621 500mAh、漫步者500mAh、华为FreeBuds Pro（未明确容量）、小米500mAh、OPPO Enco X 535mAh、realme 400mAh、三星475mAh、紫米500mAh等。耳机电池多为扣式，容量在45-108mAh之间。无线充电功能在高端产品中普及，如万魔、华为FreeBuds Pro、小米Air 2 Pro、OPPO Enco X、三星Galaxy Buds Live、"
     },
     {
-      "title": "电池与电源管理方案多样化",
-      "text": "充电盒电池容量从400mAh到1048mAh不等，耳机电池包括扣式和软包，容量从25mAh到108mAh。电源管理芯片涉及思远半导体、昇生微、钰泰、TI、NXP、三星MUA01等多家供应商，部分产品采用SoC级电源管理芯片。"
+      "title": "特色功能与差异化设计",
+      "text": "华为FreeBuds Pro采用骨声纹传感器和双天线设计；三星Galaxy Buds Live采用骨振动传感器实现骨传导通话降噪；OPPO Enco X采用同轴双单元和LDS天线；小米Air 2 Pro支持LLAC低延迟；realme Buds Air Pro支持快充；紫米PurPods Pro支持压感控制和EQsmart自适应技术。部分产品提供定制化服务（如233621 Zen Pro）。"
     },
     {
-      "title": "代表性产品覆盖不同价位与形态",
-      "text": "样本包括苹果AirPods Pro（标杆产品）、华为FreeBuds Pro（柄式入耳）、三星Galaxy Buds Live（独特外观）、OPPO Enco X（同轴双单元）、小米Air 2 Pro（性价比旗舰）、BOSE QuietComfort Earbuds（降噪老牌）、索尼WF-1000XM3（早期ANC TWS）等，展示了ANC TWS的多种设计方向。"
+      "title": "市场趋势与行业节点",
+      "text": "文章认为2020年是TWS真无线降噪耳机的重要转折节点，ANC功能从高端向中端普及，产品性能和使用体验不断向苹果AirPods Pro靠近。业内人士认为2020年是TWS耳机第二波快速发展的起点，未来ANC功能将逐渐成为标准配置。"
     }
   ],
   "image_highlights": [
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/12/主动降噪TWS耳机汇总.png",
       "description": "原文配图",
-      "caption": "文章标题图，展示“主动降噪TWS耳机汇总”字样，概括文章主题。"
+      "caption": "文章标题图：主动降噪TWS耳机汇总，展示多款产品"
     },
     {
-      "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/12/1-1024x576.jpg",
+      "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/12/A苹果.png",
       "description": "原文配图",
-      "caption": "1MORE万魔圈铁主动降噪真无线耳机的产品图，位于该品牌介绍部分。"
+      "caption": "苹果AirPods Pro产品图，作为ANC TWS耳机代表"
     },
     {
-      "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/12/3-1024x683.jpg",
+      "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/12/h华为.png",
       "description": "原文配图",
-      "caption": "苹果AirPods Pro的产品图，位于苹果品牌介绍部分。"
+      "caption": "华为FreeBuds Pro产品图，展示柄式入耳设计"
     },
     {
-      "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/12/7-1024x576.png",
+      "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/12/m小米.png",
       "description": "原文配图",
-      "caption": "华为FreeBuds Pro的产品图，位于华为品牌介绍部分。"
+      "caption": "小米Air 2 Pro产品图，展示充电盒与耳机"
     }
   ]
 }

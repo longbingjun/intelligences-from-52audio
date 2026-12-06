@@ -2,59 +2,59 @@
   "schema_version": 2,
   "status": "success",
   "model": "deepseek-v4-flash",
-  "source_hash": "0d52c7529533508edf0b06c107bbbb076399c944e2e5c8bc8a1ed7bf8c27329b",
-  "last_attempt_source_hash": "0d52c7529533508edf0b06c107bbbb076399c944e2e5c8bc8a1ed7bf8c27329b",
-  "captured_at": "2026-12-05T08:59:59.157417+00:00",
-  "last_attempt_at": "2026-12-05T08:59:59.157436+00:00",
-  "last_success_at": "2026-12-05T08:59:59.157439+00:00",
+  "source_hash": "d1739f0eaf7ec9f3a77ff6c498bf0440c3921f48518c04ad0f284b51a5bfaf4b",
+  "last_attempt_source_hash": "d1739f0eaf7ec9f3a77ff6c498bf0440c3921f48518c04ad0f284b51a5bfaf4b",
+  "captured_at": "2026-12-06T08:49:40.581410+00:00",
+  "last_attempt_at": "2026-12-06T08:49:40.581425+00:00",
+  "last_success_at": "2026-12-06T08:49:40.581427+00:00",
   "source_url": "https://www.52audio.com/archives/37138.html",
-  "overview": "本文是我爱音频网于2020年2月18日发布的年度汇总，基于长期追踪，集中梳理了漫步者已发售并完成拆解的10款耳机，包括HECATE GM4、GM6两款TWS游戏耳机，LolliPods及TWS1、TWS2、TWS3、TWS5、TWS7五款真无线耳机，以及W330NB颈挂式、W860NB头戴式两款主动降噪蓝牙耳机。文章以逐款拆解点评的形式，呈现各产品的设计结构、主控芯片与关键元器件选型，并在总结中指出漫步者蓝牙主控以高通为主要供应商，络达、原相于当年加入供应行列，主动降噪芯片选择AMS，产品线覆盖从传统音频到TWS与降噪耳机的多个形态。",
+  "overview": "本文是我爱音频网于2020年2月18日发布的年度报告，汇总了漫步者10款耳机的拆解分析。文章覆盖漫步者旗下HECATE电竞品牌的两款TWS游戏耳机（GM4、GM6）、七款TWS真无线耳机（LolliPods、TWS1、TWS2、TWS3、TWS5、TWS7）以及两款主动降噪蓝牙耳机（W330NB颈挂式、W860NB头戴式）。每款产品均给出编辑点评和主控芯片信息，并涉及电源管理、降噪、功放等关键芯片的供应商与型号。文章还总结了漫步者在蓝牙主控芯片上以高通为主，络达、原相也在2019年加入供应商行列，主动降噪芯片选择AMS。该汇总可用于了解漫步者产品线布局、芯片选型策略及拆解设计特点。",
   "key_findings": [
     {
-      "title": "覆盖范围：10款产品横跨三大形态",
-      "text": "汇总覆盖漫步者10款已拆解耳机：2款HECATE TWS游戏耳机、5款TWS真无线耳机（LolliPods、TWS1、TWS2、TWS3、TWS5、TWS7中的对应型号）、1款颈挂式主动降噪W330NB和1款头戴式主动降噪W860NB，形成从游戏、通勤到降噪的形态分布。"
+      "title": "主控芯片供应商格局",
+      "text": "漫步者10款耳机中，7款采用高通蓝牙音频SoC（QCC3020、CSRA64110、QCC3026、CSR8670、CSR8645），1款采用络达AB1526P，1款采用原相PAU1606，1款未明确主控。文章总结指出漫步者以高通为主要供应商，络达、原相在2019年加入。"
     },
     {
-      "title": "主控供应：高通为主，多供应商并存",
-      "text": "拆解显示，GM6、LolliPods、TWS1采用高通QCC3020，TWS3采用高通CSRA64110，TWS5采用高通QCC3026，TWS7采用高通CSR8670，W330NB与W860NB采用高通CSR8645；TWS2采用络达AB1526P，GM4采用原相PAU1606。文章总结称高通为主要供应商，络达、原相于当年加入。"
+      "title": "主动降噪芯片选择",
+      "text": "两款主动降噪耳机均采用ams艾迈斯半导体降噪芯片：W330NB搭载AS3415单芯片，W860NB搭载两颗AS3435。文章称AS3415标准情况下能降低95%的噪音，总谐波失真通常仅0.004%。"
     },
     {
-      "title": "降噪方案：AMS芯片用于两款降噪产品",
-      "text": "W330NB搭载高通CSR8645单芯片解决方案与ams AS3415降噪芯片，并内置TI功放IC TPA6141与TI电路保护IC BQ24314；W860NB采用高通CSR8645主控搭配两颗ams AS3435降噪芯片，文章称其达到市场主流水准。"
+      "title": "TWS产品线覆盖与迭代",
+      "text": "漫步者TWS产品从TWS1到TWS7均有拆解样本，涵盖半入耳、入耳、挂耳等形态，主控从高通QCC3020、CSRA64110、QCC3026到CSR8670，反映其TWS产品在多价位段和不同设计方向上的布局。"
     },
     {
-      "title": "电源与充电管理：第三方芯片参与",
-      "text": "GM4充电盒采用钰泰ETA9697电源管理芯片，文章描述其集成充放电、支持外部MCU控制与EN使能；TWS1充电仓采用昇生微SS809低功耗SOC控制芯片，将电源与MCU微型处理器合二为一，文章称其集成度颇高。"
+      "title": "电源管理与充电盒芯片",
+      "text": "GM4充电盒采用钰泰ETA9697电源管理芯片，TWS1充电仓采用昇生微SS809低功耗SOC控制芯片。文章提到TWS1内置大容量电池，累计续航高达32小时。"
     },
     {
-      "title": "连接与射频设计：LDS天线与蓝牙版本演进",
-      "text": "LolliPods与TWS5均采用LDS镭雕天线，文章称天线面积更大、射频性能提升；TWS5内置霍尔磁控传感器，取出耳机即开机并回连；TWS2、TWS5支持蓝牙5.0，TWS3对应方案支持蓝牙4.0+EDR，W330NB支持蓝牙4.2。"
+      "title": "电竞子品牌与游戏低延迟设计",
+      "text": "HECATE是漫步者旗下电竞品牌，GM4采用原相PAU1606芯片支持蓝牙5.0，游戏模式下延迟更低；GM6采用高通QCC3020支持aptX。两款产品均注重造型炫酷和游戏影音体验。"
     },
     {
-      "title": "市场动作：明星代言与IP联名",
-      "text": "文章总结提到，漫步者首款TWS产品命名为TWS1，并邀请盛一伦作为品牌体验官，称这是耳机产品中少有邀请明星代言的品牌；除常规TWS外还推出小黄人联名款TWS耳机，显示其在该市场的多线布局。"
+      "title": "结构设计与天线工艺",
+      "text": "LolliPods采用一体成型黑色结构件和LDS镭雕天线；TWS5也使用LDS激光直接成型天线并内置霍尔磁控传感器，取出即开机并自动回连。W860NB采用PU、电镀、金属等数十种材质和工艺结合。"
     }
   ],
   "image_highlights": [
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/02/pic_001-1-2-1024x536.jpg",
       "description": "原文配图",
-      "caption": "文章开篇配图，对应漫步者品牌与10款耳机拆解汇总主题"
+      "caption": "文章头图或漫步者品牌相关配图"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/02/pic_002-1-1-1024x712.jpg",
       "description": "原文配图",
-      "caption": "展示漫步者耳机产品外观的原文配图"
+      "caption": "漫步者耳机产品拆解汇总配图"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/02/pic_003-3-1024x576.jpg",
       "description": "原文配图",
-      "caption": "展示漫步者耳机产品或拆解细节的原文配图"
+      "caption": "漫步者耳机内部结构或芯片特写"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/02/pic_004-2-1024x576.jpg",
       "description": "原文配图",
-      "caption": "展示漫步者耳机产品或内部结构的原文配图"
+      "caption": "漫步者耳机拆解细节展示"
     }
   ]
 }
