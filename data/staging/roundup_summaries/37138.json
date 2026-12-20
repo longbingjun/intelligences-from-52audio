@@ -2,50 +2,59 @@
   "schema_version": 2,
   "status": "success",
   "model": "deepseek-v4-flash",
-  "source_hash": "1418eb38930d36e505f67fc13675cf98407014fe9c835c2f36f52888e47fb6f6",
-  "last_attempt_source_hash": "1418eb38930d36e505f67fc13675cf98407014fe9c835c2f36f52888e47fb6f6",
-  "captured_at": "2026-12-09T12:41:31.345390+00:00",
-  "last_attempt_at": "2026-12-09T12:41:31.345408+00:00",
-  "last_success_at": "2026-12-09T12:41:31.345410+00:00",
+  "source_hash": "15afaedc9c337937ec8bd0b466b9e08ee8b69f8c5a9470d85206b3eb1a608f09",
+  "last_attempt_source_hash": "15afaedc9c337937ec8bd0b466b9e08ee8b69f8c5a9470d85206b3eb1a608f09",
+  "captured_at": "2026-12-20T06:12:40.634516+00:00",
+  "last_attempt_at": "2026-12-20T06:12:40.634533+00:00",
+  "last_success_at": "2026-12-20T06:12:40.634535+00:00",
   "source_url": "https://www.52audio.com/archives/37138.html",
-  "overview": "本文是我爱音频网于2020年2月18日发布的年度拆解汇总，覆盖漫步者旗下10款耳机产品，包括HECATE GM4、GM6两款TWS游戏耳机，LolliPods及TWS1、TWS2、TWS3、TWS5、TWS7五款真无线耳机，以及W330NB颈挂式、W860NB头戴式主动降噪蓝牙耳机。文章以拆解报告为基础，逐款介绍产品设计特点、主控芯片型号及关键元器件选型，并附编辑点评。汇总显示漫步者TWS产品主控以高通方案为主，同时引入络达、原相；降噪产品采用ams降噪芯片，电源管理、功放与保护电路多选用钰泰、昇生微、TI等厂商芯片。文章还提及漫步者邀请明星代言、推出小黄人联名款等市场动作。",
+  "overview": "本文是我爱音频网对漫步者10款耳机拆解报告的年度汇总，覆盖HECATE GM4/GM6游戏耳机、LolliPods、TWS1/2/3/5/7真无线耳机以及W330NB颈挂式、W860NB头戴式主动降噪耳机。文章逐款介绍产品特点、主控芯片与设计细节，并总结漫步者蓝牙主控以高通为主，络达、原相也进入供应商行列，降噪芯片选用AMS。",
   "key_findings": [
     {
-      "title": "主控芯片以高通为主，多供应商并行",
-      "text": "10款拆解产品中，TWS1、LolliPods、HECATE GM6采用高通QCC3020，TWS5采用QCC3026，TWS3采用CSRA64110，TWS7采用CSR8670，W330NB与W860NB采用CSR8645；TWS2采用络达AB1526P，HECATE GM4采用原相PAU1606。"
+      "title": "产品线覆盖TWS、游戏与降噪",
+      "text": "汇总的10款耳机包括2款HECATE游戏TWS、6款TWS真无线、1款颈挂式主动降噪和1款头戴式主动降噪，显示漫步者已布局多个细分形态。"
     },
     {
-      "title": "主动降噪产品采用ams降噪芯片",
-      "text": "W330NB颈挂式降噪耳机搭载ams AS3415降噪芯片，W860NB头戴式降噪耳机采用两颗ams AS3435降噪芯片，主控均为高通CSR8645，并内置TI功放IC与电路保护IC。"
+      "title": "高通是蓝牙主控主要供应商",
+      "text": "TWS1、TWS2、TWS3、TWS5、TWS7及两款降噪耳机分别采用高通QCC3020、CSRA64110、QCC3026、CSR8670、CSR8645等方案；GM4采用原相PAU1606，TWS2采用络达AB1526P。"
     },
     {
-      "title": "电源管理与充电盒控制芯片选型",
-      "text": "HECATE GM4充电盒采用钰泰ETA9697电源管理芯片；TWS1充电仓采用昇生微SS809低功耗SOC控制芯片，将电源和MCU微型处理器合二为一。"
+      "title": "主动降噪芯片选用AMS",
+      "text": "W330NB采用ams AS3415降噪芯片，W860NB采用两颗ams AS3435降噪芯片，两款产品的主控均为高通CSR8645。"
     },
     {
-      "title": "TWS产品覆盖多种形态与功能定位",
-      "text": "拆解产品涵盖半入耳式LolliPods、入耳式TWS1/2/3/5、挂耳式TWS7及游戏耳机HECATE GM4/GM6；部分产品支持aptX、LDS镭雕天线、霍尔磁控传感器、触控操作等特性。"
+      "title": "TWS设计强调连接与结构",
+      "text": "多款TWS采用LDS镭雕天线、蓝牙5.0、aptX解码等设计；LolliPods采用一体成型黑色结构件，TWS5内置霍尔磁控传感器，取出即开机并自动回连。"
     },
     {
-      "title": "市场推广与产品线延伸",
-      "text": "文章提及漫步者首款TWS产品命名为TWS1，邀请盛一伦作为品牌体验官，并推出小黄人联名款TWS耳机，产品线从桌面音箱延伸至TWS、降噪耳机等品类。"
+      "title": "游戏耳机侧重低延迟与防护",
+      "text": "HECATE GM4采用原相PAU1606并支持游戏模式低延迟，充电盒搭载钰泰ETA9697电源管理芯片；GM6采用高通QCC3020，充电盒及耳机自带灯效。"
+    },
+    {
+      "title": "市场推广结合明星与IP",
+      "text": "文章提到漫步者邀请盛一伦作为品牌体验馆，并推出小黄人联名款TWS耳机，以明星代言和动漫IP形象推广TWS产品。"
     }
   ],
   "image_highlights": [
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/02/pic_001-1-2-1024x536.jpg",
       "description": "原文配图",
-      "caption": "文章头图或产品汇总配图，展示漫步者耳机拆解汇总主题"
+      "caption": "文章首图，展示漫步者耳机拆解汇总主题"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/02/pic_002-1-1-1024x712.jpg",
       "description": "原文配图",
-      "caption": "原文配图，对应漫步者某款耳机的拆解或产品展示"
+      "caption": "HECATE GM4 TWS游戏耳机相关配图"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/02/pic_003-3-1024x576.jpg",
       "description": "原文配图",
-      "caption": "原文配图，展示漫步者耳机内部结构或芯片细节"
+      "caption": "HECATE GM6 TWS游戏耳机相关配图"
+    },
+    {
+      "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2020/02/pic_004-2-1024x576.jpg",
+      "description": "原文配图",
+      "caption": "LolliPods真无线耳机相关配图"
     }
   ]
 }
