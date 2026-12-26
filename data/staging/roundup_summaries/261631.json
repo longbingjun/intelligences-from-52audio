@@ -2,55 +2,55 @@
   "schema_version": 2,
   "status": "success",
   "model": "deepseek-v4-flash",
-  "source_hash": "49e449829a9a8e2196f89b89ada45801d7577d1e299a8e9e3a0ff4c877d7b4ef",
-  "last_attempt_source_hash": "49e449829a9a8e2196f89b89ada45801d7577d1e299a8e9e3a0ff4c877d7b4ef",
-  "captured_at": "2026-12-25T07:38:30.236719+00:00",
-  "last_attempt_at": "2026-12-25T07:38:30.236739+00:00",
-  "last_success_at": "2026-12-25T07:38:30.236741+00:00",
+  "source_hash": "55a14d9542bf46bf979e303fb0160aa27341e9b8e4951a594c13c4805c9f160d",
+  "last_attempt_source_hash": "55a14d9542bf46bf979e303fb0160aa27341e9b8e4951a594c13c4805c9f160d",
+  "captured_at": "2026-12-26T07:13:19.891390+00:00",
+  "last_attempt_at": "2026-12-26T07:13:19.891411+00:00",
+  "last_success_at": "2026-12-26T07:13:19.891413+00:00",
   "source_url": "https://www.52audio.com/archives/261631.html",
-  "overview": "本文汇总了我爱音频网2025年发布的41款传统入耳式TWS耳机拆解报告，覆盖acer、Apple、倍思、Bose、华为、小米等23个品牌。文章通过拆解展示了充电盒与耳机内部的硬件配置，包括电源管理芯片、蓝牙音频SoC、电池、传感器等，并统计了主要芯片厂商的采用占比。内容可用于了解TWS耳机内部高度集成化的设计趋势、主流芯片方案及供应链格局，为竞品分析提供参考。",
+  "overview": "我爱音频网汇总了2025年发布的41款传统入耳式TWS耳机拆解报告，覆盖23个品牌，包括Apple、华为、小米、OPPO、vivo、倍思、漫步者等。文章聚焦充电盒与耳机的内部硬件配置，统计了电源管理芯片、蓝牙音频SoC、锂电保护IC、电池等关键元器件的供应商及占比，并列举了多款代表性产品的详细拆解信息。整体显示TWS耳机内部配置已高度集成化，充电盒SoC和耳机SoC方案成为主流，同时产品形态和功能持续丰富，涵盖降噪、带屏、游戏等细分场景。",
   "key_findings": [
     {
-      "title": "充电盒电源管理芯片厂商集中度较高",
-      "text": "41款产品中，充电盒电源管理芯片来自8大厂商的22款方案。SinhMicro昇生微电子占比29.27%，INJOINIC英集芯占比26.83%，ETA钰泰占比12.20%，前三家合计近七成。ETA9030V、英集芯IP5528/IP5529、昇生微SS88E8H等方案被多款产品采用。"
+      "title": "充电盒电源管理芯片高度集中",
+      "text": "41款产品充电盒电源管理芯片来自8大厂商的22款方案，其中昇生微电子占比29.27%，英集芯26.83%，钰泰12.20%，来远电子7.32%，瑞萨4.88%，其余厂商各占2.44%或7.32%。"
     },
     {
-      "title": "蓝牙音频SoC以恒玄、杰理、中科蓝讯、物奇为主",
-      "text": "耳机蓝牙音频SoC涉及9大原厂32款方案。BES恒玄科技占比26.83%，JL杰理科技19.51%，Bluetrum中科蓝讯17.07%，WUQI物奇17.07%，四家合计超过80%。物奇WQ7034AX、恒玄BES2600IHC/BES2710IUC、中科蓝讯BT8932H、杰理JL7096D等被多款产品采用。"
+      "title": "蓝牙音频SoC多元竞争",
+      "text": "耳机蓝牙音频SoC涵盖9大原厂32款方案，恒玄科技占比26.83%，杰理科技19.51%，中科蓝讯17.07%，物奇17.07%，达发、海思、高通各4.88%，苹果和瑞昱各2.44%。"
     },
     {
-      "title": "电池与保护IC供应商多元化",
-      "text": "充电盒电池厂商包括WEL旭航诚、GF新余赣锋、VDL紫建电子等，其中WEL、赣锋、紫建被多款产品采用；耳机电池以MIC-POWER微电新能源、VDL紫建电子等为主。锂电保护IC方面，WINSEMI稳先微WSDF2310系列、ICM创芯微CM1126B系列等出现频率较高。"
+      "title": "锂电保护与电池供应商格局",
+      "text": "锂电保护IC以稳先微、创芯微等为主，稳先微WSDF2310系列、创芯微CM1126B系列获多款采用；充电盒电池供应商包括旭航诚、新余赣锋、紫建电子等，耳机电池以微电新能源、紫建电子等较多。"
     },
     {
-      "title": "内部配置高度集成化，SoC方案成为主流",
-      "text": "拆解显示，TWS耳机充电盒内部主要配置电池、电源管理芯片、升压芯片、过压过流保护IC等；耳机内部涵盖电池、扬声器、麦克风、蓝牙音频SoC、触摸检测IC等。文章指出，经过多年发展，充电盒SoC、耳机SoC方案是当下的主流，内部配置已高度集成化。"
+      "title": "产品形态与功能多样化",
+      "text": "汇总产品涵盖入耳式、半入耳式、豆状等形态，功能上包括主动降噪、空间音频、心率检测、带屏触控、游戏低延迟等，满足不同价位和场景需求。"
     },
     {
-      "title": "产品形态与功能持续丰富",
-      "text": "汇总产品涵盖入耳式、半入耳式、豆状等多种形态，部分产品配备屏幕、心率传感器、陀螺仪等。例如Apple AirPods Pro 3内置心率传感器和皮肤识别传感器；小米Buds 5 Pro采用高通骁龙S7音频平台并配备6轴陀螺仪；倍思M2s Ultra、纽曼G9等搭载触摸显示屏。"
+      "title": "代表性产品方案示例",
+      "text": "Apple AirPods Pro 3采用苹果H2芯片SiP封装，内置心率传感器；华为FreeBuds Pro 4采用麒麟A2芯片和双单元；小米Buds 5 Pro采用高通骁龙S7平台和三单元；倍思多款产品采用英集芯充电仓SoC和中科蓝讯蓝牙SoC。"
     }
   ],
   "image_highlights": [
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210474389.jpeg",
       "description": "原文配图",
-      "caption": "文章配图，可能展示TWS耳机拆解汇总的概览或产品集合"
+      "caption": "文章头图，展示TWS耳机拆解汇总主题"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210474072.png",
       "description": "原文配图",
-      "caption": "文章配图，可能为充电盒电源管理芯片厂商占比图表"
+      "caption": "充电盒电源管理芯片厂商占比饼图"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210473540.png",
       "description": "原文配图",
-      "caption": "文章配图，可能为耳机蓝牙音频SoC厂商占比图表"
+      "caption": "耳机蓝牙音频SoC厂商占比饼图"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210473346.png",
       "description": "原文配图",
-      "caption": "文章配图，可能展示某款TWS耳机或充电盒的内部结构"
+      "caption": "部分TWS耳机产品拆解内部结构图"
     }
   ]
 }
