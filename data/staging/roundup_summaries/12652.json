@@ -2,59 +2,55 @@
   "schema_version": 2,
   "status": "success",
   "model": "deepseek-v4-flash",
-  "source_hash": "b0e9d76f8797302789b6a41634339966a67eefa783b57faaf961fd1a66ce398a",
-  "last_attempt_source_hash": "b0e9d76f8797302789b6a41634339966a67eefa783b57faaf961fd1a66ce398a",
-  "captured_at": "2026-12-27T07:07:01.998839+00:00",
-  "last_attempt_at": "2026-12-27T07:07:01.998854+00:00",
-  "last_success_at": "2026-12-27T07:07:01.998857+00:00",
+  "source_hash": "7bc6f60dd178536888a5bca371a0dc90f7b65d8ac10e435c86fa9b7522caa37d",
+  "last_attempt_source_hash": "7bc6f60dd178536888a5bca371a0dc90f7b65d8ac10e435c86fa9b7522caa37d",
+  "captured_at": "2026-12-29T08:16:19.822642+00:00",
+  "last_attempt_at": "2026-12-29T08:16:19.822658+00:00",
+  "last_success_at": "2026-12-29T08:16:19.822661+00:00",
   "source_url": "https://www.52audio.com/archives/12652.html",
-  "overview": "我爱音频网于2018年12月27日发布《五款手机3.5mm接口耳机拆解汇总》，对Apple EarPods、华为AM115经典版、OPPO MH135、三星EHS64和vivo XE710五款手机附送3.5mm插头耳机进行拆解对比。文章背景指出，手机厂商附送耳机在减少，部分手机接口在转变，但2018年仍有不少手机内置3.5mm音频接口，USB-C或Lightning转接线另一端也仍是3.5mm耳机插座。拆解内容覆盖耳塞类型、麦克风类型、线控按键、扬声器与振膜、泄压孔及线控内部结构等，并总结半入耳式占比、MEMS与驻极体麦克风分布、单按键与三按键设计差异。",
+  "overview": "我爱音频网于2018年12月27日发布《五款手机3.5mm接口耳机拆解汇总》，对苹果EarPods、华为AM115经典版、OPPO MH135、三星EHS64和vivo XE710五款手机附送的有线耳机进行拆解对比。文章指出，尽管部分手机取消耳机孔，但2018年仍有不少手机内置3.5mm接口，且转接线另一端仍为3.5mm插座，因此3.5mm手机耳机尚未退出市场。拆解覆盖耳塞类型、麦克风类型、线控按键设计、扬声器振膜及腔体结构等，并总结出半入耳式过半、MEMS与驻极体麦克风并存、单按键与三按键设计分化等共同趋势。",
   "key_findings": [
     {
-      "title": "覆盖范围与样本构成",
-      "text": "文章汇总五款主流手机附送的3.5mm插头耳机，分别为Apple EarPods、华为AM115经典版、OPPO MH135、三星EHS64和vivo XE710，拆解展示耳塞类型、麦克风、线控按键、扬声器、振膜及泄压孔等结构。"
-    },
-    {
       "title": "半入耳式设计占多数",
-      "text": "五款耳机中过半采用半入耳式设计，包括Apple EarPods、华为AM115经典版和OPPO MH135；三星EHS64与vivo XE710为入耳式。文章总结称，半入耳式给耳朵带来的不适感更小，但低音效果和隔音效果不如入耳式。"
+      "text": "五款耳机中，苹果EarPods、华为AM115经典版和OPPO MH135采用半入耳式设计，三星EHS64和vivo XE710采用入耳式设计。文章总结称，半入耳式对耳朵不适感更小，但低音和隔音效果不如入耳式。"
     },
     {
       "title": "麦克风方案分化",
-      "text": "三星EHS64和Apple EarPods采用MEMS贴片硅麦，华为AM115经典版、OPPO MH135和vivo XE710采用驻极体麦克风。拆解图注分别展示了线控内的MEMS麦克风或驻极体麦克风位置。"
+      "text": "苹果EarPods和三星EHS64采用MEMS贴片硅麦，华为AM115经典版、OPPO MH135和vivo XE710采用驻极体麦克风。拆解显示，MEMS麦克风位于线控内，驻极体麦克风同样集成在线控或按键小板上。"
     },
     {
-      "title": "线控按键设计差异",
-      "text": "OPPO MH135和vivo XE710采用简洁的单按键设计；Apple EarPods、三星EHS64和华为AM115经典版采用经典的三按键设计。华为线控上可见音量控制按键和中间多功能按键，OPPO线控上只有一个多功能按键。"
+      "title": "线控按键设计两派",
+      "text": "OPPO MH135和vivo XE710采用简洁的单按键设计，苹果EarPods、三星EHS64和华为AM115经典版采用经典的三按键设计。华为线控上的三个微动按键包含音量控制和多功能按键。"
     },
     {
-      "title": "振膜与声学结构",
-      "text": "Apple EarPods采用羊毛纸盆振膜，边缘为淡蓝色软胶；华为AM115经典版、OPPO MH135和vivo XE710采用透明塑料振膜。华为和OPPO耳机均提到独立气流腔体、低音导向孔；vivo XE710有两个泄压孔，三星EHS64底部有一个泄压孔。"
+      "title": "振膜与腔体结构差异",
+      "text": "苹果EarPods采用羊毛纸盆振膜，边缘为淡蓝色软胶；华为AM115经典版、OPPO MH135和vivo XE710采用透明塑料振膜。华为和OPPO耳机均采用独立气流腔体与低音导向孔，vivo XE710有两个泄压孔，三星EHS64底部有一个泄压孔。"
     },
     {
-      "title": "线控与扬声器内部细节",
-      "text": "Apple EarPods线控按键有金属罩保护，PCB背面为黑色且只有焊点；华为AM115经典版线控内有三个微动按键，扬声器导线打结防拉扯；vivo XE710扬声器正面有金属罩，导线打结防止扯出。"
+      "title": "3.5mm接口仍有市场基础",
+      "text": "文章指出，2018年仍有很多手机采用机身内置3.5mm音频接口，即便USB-C或Lightning接口转接线，另一端也还是3.5mm耳机插座，因此3.5mm手机耳机还不需要急着退出历史舞台。"
     }
   ],
   "image_highlights": [
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2018/12/1.jpeg",
       "description": "原文配图",
-      "caption": "原文配图，展示拆解汇总中的耳机产品图。"
+      "caption": "原文配图，展示拆解汇总中的耳机产品外观或拆解细节"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2018/12/2.jpeg",
       "description": "原文配图",
-      "caption": "原文配图，展示拆解汇总中的耳机产品图。"
+      "caption": "原文配图，展示拆解汇总中的耳机产品外观或拆解细节"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2018/12/3.jpeg",
       "description": "原文配图",
-      "caption": "原文配图，展示拆解汇总中的耳机产品图。"
+      "caption": "原文配图，展示拆解汇总中的耳机产品外观或拆解细节"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2018/12/4.jpeg",
       "description": "原文配图",
-      "caption": "原文配图，展示拆解汇总中的耳机产品图。"
+      "caption": "原文配图，展示拆解汇总中的耳机产品外观或拆解细节"
     }
   ]
 }
