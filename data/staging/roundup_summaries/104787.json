@@ -2,59 +2,59 @@
   "schema_version": 2,
   "status": "success",
   "model": "deepseek-v4-flash",
-  "source_hash": "1787dd9d1e2f653161be3ee19b21adf4792b9cce8e0fab674aa13c64ab8f5719",
-  "last_attempt_source_hash": "1787dd9d1e2f653161be3ee19b21adf4792b9cce8e0fab674aa13c64ab8f5719",
-  "captured_at": "2026-12-22T07:30:58.544653+00:00",
-  "last_attempt_at": "2026-12-22T07:30:58.544669+00:00",
-  "last_success_at": "2026-12-22T07:30:58.544672+00:00",
+  "source_hash": "cc21c7838a966a5fd5bfb95f980c94dce3215910c0cb533f32f0f794d2d06620",
+  "last_attempt_source_hash": "cc21c7838a966a5fd5bfb95f980c94dce3215910c0cb533f32f0f794d2d06620",
+  "captured_at": "2027-01-01T08:08:01.913530+00:00",
+  "last_attempt_at": "2027-01-01T08:08:01.913543+00:00",
+  "last_success_at": "2027-01-01T08:08:01.913546+00:00",
   "source_url": "https://www.52audio.com/archives/104787.html",
-  "overview": "本文是我爱音频网基于超过700款音频产品拆解报告发布的2021年度汇总，聚焦三体微电子电感在TWS耳机及充电盒中的应用。文章先说明电感在充电盒快充/升压芯片外围及耳机开关型DC/DC电源转换中的储能作用，指出每款TWS耳机至少需3-9颗甚至更多功率电感；随后介绍三体微SCCB、SWFI、SDHL、SDHJ、SDHK、SDHC、SZFC、SHIP等系列近百款型号的定位，并汇总SDHL全磁屏蔽精密绕线电感在一加、QCY、LOOP、声阔、魔声等已上市TWS耳机拆解中的实际应用。",
+  "overview": "本文是我爱音频网基于超过700款音频产品拆解报告发布的2021年度汇总，聚焦三体微电子全磁屏蔽功率精密绕线电感在TWS耳机中的应用。文章介绍了电感在TWS充电盒与耳机内的作用及用量（每款至少3-9颗），梳理了三体微SCCB、SWFI、SDHL、SDHJ/K、SDHC、SZFC等系列的产品定位与特点，并列举了一加Buds Z2、QCY T17、LOOP-T6、声阔LIFE A2 NC+、魔声CLARITY 8.0 ANC等采用SDHL系列的具体拆解案例，展示了该系列在蓝牙音频SoC外围供电中的实际应用。",
   "key_findings": [
     {
-      "title": "电感用量与TWS耳机功能复杂度相关",
-      "text": "文章指出，充电盒内电感主要作为快充芯片和升压电源芯片外围储能器件；耳机内因待机降耗需开关型DC/DC电源芯片，外围搭配功率电感。根据产品定位，每款TWS耳机至少需要3-9颗甚至更多功率电感。"
+      "title": "电感在TWS耳机中的用量与作用",
+      "text": "文章指出，TWS充电盒内电感主要作为快充芯片和升压电源芯片外围的储能器件；耳机内部为降低待机功耗需使用开关型DC/DC电源芯片，外围搭配功率电感器作为储能器件。根据产品定位不同，每款TWS耳机中至少需要3-9颗甚至更多的功率电感。"
     },
     {
-      "title": "三体微按充电盒与耳机端划分产品系列",
-      "text": "三体微针对TWS充电盒推出SCCB全磁屏蔽一体成型电感、SWFI磁胶绕线电感；针对耳机端推出SDHL全磁屏蔽精密绕线电感、SDHJ/K、SDHC半磁屏蔽、SZFC磁开路式等系列，共多款系列近百款型号，覆盖不同成本与性能定位。"
+      "title": "三体微TWS电感产品线覆盖多定位",
+      "text": "三体微针对TWS充电盒和耳机推出SCCB、SWFI、SDHL、SDHJ、SDHK、SDHC、SZFC、SHIP等多款系列、型号近百款电感。其中SCCB为全磁屏蔽一体成型电感用于充电仓；SWFI为磁胶绕线电感，适配成本压力较大的产品；SDHC为半磁屏蔽功率电感，针对中低端TWS耳机；SZFC为磁开路式功率电感，针对低端定位产品。"
     },
     {
-      "title": "SDHL系列主打全磁屏蔽与降噪优化",
-      "text": "文章称SDHL为三体微最新推出的全磁屏蔽功率精密绕线电感，应用于RF射频电路、独立音频DSP、触控IC、内核电压、独立存储芯片等供电；全磁屏蔽结构可降低辐射与干扰，优化底噪、pop音，包裹铜线可抑制啸叫，底部铜线无裸露以提升贴片品控。"
+      "title": "SDHL全磁屏蔽精密绕线电感的技术特点",
+      "text": "SDHL系列是三体微针对耳机内应用推出的全磁屏蔽功率精密绕线电感，文章称三体微为国内首家突破这一工艺难度的电感厂商。该系列采用全磁屏蔽结构以降低辐射与干扰，可优化底噪、pop音等问题；对铜线进行包裹以抑制啸叫；屏蔽层采用增强磁导率材质，电感底部可走线，底部铜线无裸露可避免贴片时高温锡膏溅射。"
     },
     {
-      "title": "SDHL1608系列规格与封装信息",
-      "text": "文中给出SDHL1608F4R7MT规格：电感值4.7±20%μH、直流电阻700±10%mΩ、饱和电流450mA、温升电流400mA；SDHL1608F100MT为10±20%μH、1500±10%mΩ、320mA、270mA。SDHL1608系列采用0603英制贴片封装，提供1μH到22μH标准档位感量。"
+      "title": "SDHL系列已进入多个品牌TWS耳机拆解案例",
+      "text": "文章列举了已应用SDHL系列全磁屏蔽精密绕线电感的上市TWS耳机，包括一加OnePlus Buds Z2、QCY T17、LOOP-T6、声阔LIFE A2 NC+、魔声CLARITY 8.0 ANC等。拆解显示这些产品分别在恒玄BES2500Z、杰理AD6973D4、物奇WQ7033A等蓝牙音频SoC外围配备SDHL系列电感用于降压供电。"
     },
     {
-      "title": "已上市TWS耳机拆解案例覆盖多品牌",
-      "text": "文章汇总的SDHL应用案例包括一加OnePlus Buds Z2、QCY T17、LOOP-T6、声阔LIFE A2 NC+、魔声CLARITY 8.0 ANC。拆解显示这些耳机分别搭配恒玄BES2500Z、杰理AD6973D4、物奇WQ7033A等蓝牙音频SoC，SDHL电感用于芯片外围降压供电，声阔与魔声产品分别配备三颗和两颗。"
+      "title": "具体型号与参数在拆解中被披露",
+      "text": "文章披露了部分SDHL1608系列型号参数：SDHL1608F4R7MT电感值4.7±20%μH、直流电阻700±10%mΩ、饱和电流450mA、温升电流400mA，用于一加Buds Z2、声阔LIFE A2 NC+和魔声CLARITY 8.0 ANC；SDHL1608F100MT电感值10±20%μH、直流电阻1500±10%mΩ、饱和电流320mA、温升电流270mA，用于QCY T17。"
     },
     {
-      "title": "TWS小型化推动电感尺寸与干扰控制需求",
-      "text": "文章总结认为，随着TWS耳机功能丰富、控制芯片数量增加，对电感性能和使用数量提出更高需求；耳机体积限制使内部布板空间被压缩，电感尺寸及对周围电路的干扰性变得尤为重要。"
+      "title": "TWS功能增加推动电感性能与数量需求",
+      "text": "文章总结认为，随着TWS耳机功能不断丰富、耳机内控制芯片数量增加以及用户对产品性能要求提升，对电感的性能和使用数量均提出更高需求；同时TWS耳机体积限制使内部布板空间被持续压缩，电感的尺寸和对周围电路的干扰性也尤为重要。"
     }
   ],
   "image_highlights": [
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2022/01/uigVLF9vRVQMX5zc.jpgthumbnail.jpg",
       "description": "uigVLF9vRVQMX5zc.jpgthumbnail",
-      "caption": "文章配图，展示三体微电子电感产品相关图片"
+      "caption": "文章配图，展示三体微电子电感产品在TWS耳机应用汇总中的相关画面"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2022/01/Kpkma2qbBc4UrgiO.jpgthumbnail.jpg",
       "description": "Kpkma2qbBc4UrgiO.jpgthumbnail",
-      "caption": "文章配图，展示三体微电子电感产品相关图片"
+      "caption": "文章配图，展示三体微电子电感产品在TWS耳机应用汇总中的相关画面"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2022/01/AJXHM7Gfj6OKWSyM.pngthumbnail.jpg",
       "description": "AJXHM7Gfj6OKWSyM.pngthumbnail",
-      "caption": "文章配图，展示三体微电子电感产品相关图片"
+      "caption": "文章配图，展示三体微电子电感产品在TWS耳机应用汇总中的相关画面"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2022/01/MnpTWhkZtnBHWMg1.pngthumbnail.jpg",
       "description": "MnpTWhkZtnBHWMg1.pngthumbnail",
-      "caption": "文章配图，展示三体微电子电感产品相关图片"
+      "caption": "文章配图，展示三体微电子电感产品在TWS耳机应用汇总中的相关画面"
     }
   ]
 }
