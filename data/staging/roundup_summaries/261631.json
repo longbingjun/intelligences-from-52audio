@@ -2,50 +2,55 @@
   "schema_version": 2,
   "status": "success",
   "model": "deepseek-v4-flash",
-  "source_hash": "201073dc4266b27f6f818db30c69759f6c79c87999544e3beec95e690449c9a7",
-  "last_attempt_source_hash": "201073dc4266b27f6f818db30c69759f6c79c87999544e3beec95e690449c9a7",
-  "captured_at": "2027-01-01T08:07:51.508950+00:00",
-  "last_attempt_at": "2027-01-01T08:07:51.508967+00:00",
-  "last_success_at": "2027-01-01T08:07:51.508970+00:00",
+  "source_hash": "df721c99de1169b639af2bc7d6f93f4c582116c76619a02e44fa1f193ab3ce83",
+  "last_attempt_source_hash": "df721c99de1169b639af2bc7d6f93f4c582116c76619a02e44fa1f193ab3ce83",
+  "captured_at": "2027-01-02T07:42:35.609391+00:00",
+  "last_attempt_at": "2027-01-02T07:42:35.609410+00:00",
+  "last_success_at": "2027-01-02T07:42:35.609413+00:00",
   "source_url": "https://www.52audio.com/archives/261631.html",
-  "overview": "我爱音频网于2025年12月发布TWS耳机拆解汇总，覆盖23个品牌41款入耳式产品，聚焦内部硬件配置。文章指出充电盒与耳机内部已高度集成化，充电盒SoC、耳机SoC方案成为主流。汇总显示电源管理芯片、蓝牙音频SoC、锂电保护IC等关键器件存在多厂商竞争格局，部分型号获多款产品采用。同时，电池、麦克风、传感器等元器件也有丰富方案。文章还提及产品形态与功能持续丰富，涵盖降噪、带屏、游戏等细分场景。",
+  "overview": "我爱音频网于2025年12月发布TWS耳机拆解汇总文章，覆盖2025年以来发布的41款传统入耳式TWS耳机，涉及acer、Apple、倍思、Bose、漫步者、华为、小米等23个品牌。文章通过拆解报告分析了各产品的功能特点、外观设计和内部硬件配置，并统计了充电盒电源管理芯片、耳机蓝牙音频SoC、锂电保护IC、电池等关键元器件的供应商占比。汇总显示，TWS耳机内部配置已高度集成化，充电盒SoC和耳机SoC方案成为主流，同时带屏、游戏、降噪等细分功能产品不断涌现。",
   "key_findings": [
     {
-      "title": "充电盒电源管理芯片集中度较高",
-      "text": "41款产品充电盒电源管理芯片涉及8大厂商22款方案，SinhMicro昇生微电子占比29.27%，INJOINIC英集芯26.83%，ETA钰泰12.20%，LY来远电子7.32%，其余厂商占比均低于5%。ETA9030V、英集芯IP5528/IP5529、昇生微SS88E8H获多款产品采用。"
+      "title": "充电盒电源管理芯片高度集中",
+      "text": "41款产品充电盒电源管理芯片来自8大厂商的22款方案，其中昇生微电子占比29.27%、英集芯26.83%、钰泰12.20%，前三合计近七成；ETA9030V、IP5528/IP5529、SS88E8H等型号获多款产品采用。"
     },
     {
-      "title": "蓝牙音频SoC多强并立",
-      "text": "耳机蓝牙音频SoC来自9大原厂32款方案，BES恒玄科技占比26.83%，JL杰理科技19.51%，Bluetrum中科蓝讯与WUQI物奇各17.07%，AIROHA达发、HiSilicon海思、Qualcomm高通各4.88%，Apple苹果与REALTEK瑞昱各2.44%。物奇WQ7034AX、恒玄BES2600IHC/BES2710IUC、中科蓝讯BT8932H、杰理JL7096D获多款采用。"
+      "title": "蓝牙音频SoC国产厂商主导",
+      "text": "耳机蓝牙音频SoC涵盖9大原厂32款方案，恒玄科技以26.83%居首，杰理科技19.51%、中科蓝讯17.07%、物奇17.07%紧随其后；WQ7034AX、BES2600IHC、BT8932H、JL7096D等方案被多款产品采用。"
     },
     {
-      "title": "保护IC与电池供应商分散",
-      "text": "过压过流保护IC包括LPS微源LP5308、Prisemi芯导P14C1S等获多款采用；锂电保护IC中WINSEMI稳先微WSDF2310/WSDY3302系列、ICM创芯微CM1126B/CM1125/CM112E系列获多款采用。充电盒电池厂商包括WEL旭航诚、GF新余赣锋、VDL紫建电子等；耳机电池厂商包括MIC-POWER微电新能源、VDL紫建电子等。"
+      "title": "锂电保护与电池供应多元",
+      "text": "锂电池保护IC以稳先微、创芯微、赛芯电子为主，WSDF2310系列、CM1126B系列等获多款采用；充电盒电池供应商包括旭航诚、新余赣锋、紫建电子等，耳机电池以微电新能源、紫建电子等较多。"
     },
     {
-      "title": "传感器与被动元件方案丰富",
-      "text": "扬声器来自盛佳丽、泉声、瑞勤电子、楼氏电子等；MEMS麦克风来自瑞勤电子、敏芯微电子、意芯微电子等；电感器来自顺络电子、德立电子、三体微电子等；6轴陀螺仪来自ST意法半导体、TDK、博世等；入耳检测/触摸检测/压力检测传感器来自艾为电子、天易合芯、纽迪瑞等。"
+      "title": "功能集成与形态创新并行",
+      "text": "产品覆盖降噪、游戏、带屏、半入耳等多种形态，部分充电盒集成触摸屏、LED数显或RGB灯效；耳机普遍采用多颗MEMS麦克风，部分搭载双单元/三单元、骨传导VPU、心率传感器或陀螺仪。"
     },
     {
-      "title": "产品形态与功能持续分化",
-      "text": "汇总产品涵盖入耳式、半入耳式、豆状等形态，功能上出现带屏充电盒（如倍思M2s Ultra、纽曼G9）、游戏耳机（JBL QUANTUM BEAM、机械师TH70 Pro）、无线耳鼠二合一（荣耀亲选悦喔无线耳鼠Pro）等差异化设计，部分产品支持无线充电、主动降噪、空间音频相关硬件预置。"
+      "title": "代表性样本体现方案差异",
+      "text": "Apple AirPods Pro 3延续H2芯片并采用SiP封装；华为FreeBuds Pro 4/FreeBuds 6采用自研麒麟A2芯片；倍思多款产品采用英集芯充电仓SoC；小米Buds 5 Pro采用高通骁龙S7平台；JBL游戏耳机采用恒玄BES2600IHC3-6X。"
     }
   ],
   "image_highlights": [
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210474072.png",
       "description": "原文配图",
-      "caption": "原文配图：充电盒电源管理芯片厂商占比饼图"
+      "caption": "文章展示的充电盒电源管理芯片厂商占比饼图，昇生微电子、英集芯、钰泰位列前三。"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210473540.png",
       "description": "原文配图",
-      "caption": "原文配图：耳机蓝牙音频SoC厂商占比饼图"
+      "caption": "文章展示的耳机蓝牙音频SoC厂商占比饼图，恒玄科技占比最高，杰理、中科蓝讯、物奇紧随。"
     },
     {
       "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210473346.png",
       "description": "原文配图",
-      "caption": "原文配图：产品拆解内部结构展示"
+      "caption": "文章展示的过压过流保护IC厂商及方案汇总图，微源半导体、芯导科技等方案被多款产品采用。"
+    },
+    {
+      "url": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/12/2026011210473146.png",
+      "description": "原文配图",
+      "caption": "文章展示的锂电池保护IC厂商及方案汇总图，稳先微、创芯微等系列获多款产品采用。"
     }
   ]
 }
